@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ex1_Ruisekiwa", "Ex1_Ruisekiwa\Ex1_Ruisekiwa.csproj", "{768D82B1-685A-47AB-AD90-610B5CE9B4AD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ex2_Skylinie", "Ex2_Skylinie\Ex2_Skylinie.csproj", "{3AD5D642-D718-4471-BD10-CDF113303C68}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{768D82B1-685A-47AB-AD90-610B5CE9B4AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{768D82B1-685A-47AB-AD90-610B5CE9B4AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{768D82B1-685A-47AB-AD90-610B5CE9B4AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{768D82B1-685A-47AB-AD90-610B5CE9B4AD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3AD5D642-D718-4471-BD10-CDF113303C68}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3AD5D642-D718-4471-BD10-CDF113303C68}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3AD5D642-D718-4471-BD10-CDF113303C68}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3AD5D642-D718-4471-BD10-CDF113303C68}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
